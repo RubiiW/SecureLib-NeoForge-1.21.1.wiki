@@ -6,7 +6,7 @@
 Make an issue to suggest it, I'll be as quick as possible to review and add it (if it fits).
 
 ### For Modpack makers:
-You can use this mod in your modpack by giving proper credit
+You can use this mod in your modpack if you give proper credit.
 
 ## **Content:**
 * [Recipes](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Recipes)
