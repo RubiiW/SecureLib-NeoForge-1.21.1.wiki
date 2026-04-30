@@ -2,10 +2,10 @@
 
 # Welcome to the home page of the SecureLib Wiki for Devs!
 
-Content:
+**Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
-* Block Registering
-* API Utils
+* [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
+* [API Utils]()
 
 ## Installation
 Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```. It should look like this:
@@ -25,3 +25,6 @@ dependencies {
 }
 ```
 You can then reload your gradle project to download the dependencies.
+
+## Block Registry
+To register you own custom SecureLib blocks (like a keypad in this example), you can use the ```registerKeypad()``` method
