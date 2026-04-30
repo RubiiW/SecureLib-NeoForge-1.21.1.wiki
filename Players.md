@@ -13,7 +13,7 @@ You can use this mod in your modpack if you give proper credit.
 * [Clearance & Frequency System](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Clearance--Frequency-System)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Tags)
 
-### RECIPES:
+### Recipes:
 #### INGREDIENTS:
 **Data Chip**
 
@@ -49,7 +49,7 @@ You can use this mod in your modpack if you give proper credit.
 
 ![Card Reader Recipe](https://cdn.modrinth.com/data/cached_images/cea83b2df82c8b429d1a69ed5ba83a8bc3f638e6.png)
 
-### CLEARANCE & FREQUENCY SYSTEM
+### Clearance & Frequency System
 **You can finally make your own security infrastructure for your ~~Nuclear Power Plant~~ spider farm!**
 
 - The Clearance is a value between 1 and 9, any Keycard can open Card Readers with an equal or greater Clearance, for instance, a Keycard with a clearance of 4 can interact with a Card Reader wich Clearance is 1, 2, 3 or 4.
