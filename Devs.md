@@ -6,3 +6,22 @@ Content:
 * Installation
 * Block Registering
 * API Utils
+
+## Installation
+Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```. It should look like this:
+
+```
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+```
+
+Then, still in your ```build.gradle```, edit the ```dependencies``` category to include ```implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'```.
+
+It should look like this. Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the currently latest ```1.5.3```).
+```
+dependencies {
+    implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'
+}
+```
+You can then reload your gradle project to download the dependencies.
