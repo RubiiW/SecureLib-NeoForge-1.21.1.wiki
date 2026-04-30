@@ -1,6 +1,6 @@
 <img width="780" height="320" alt="Securelib Players Banner x10" src="https://github.com/user-attachments/assets/b50b4ea8-9a48-460d-9c18-ff4537adcea5" />
 
-# Welcome to the home page of the SecureLib Wiki for Devs!
+# Welcome to the home page of the SecureLib Wiki for Players!
 
 ### Any special needs about the mod/features?
 Make an issue to suggest it, I'll be as quick as possible to review and add it (if it fits).
