@@ -5,7 +5,8 @@
 **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
 * [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
-* [API Utils]()
+* [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
+* [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
 
 ## Installation
 Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```. It should look like this:
@@ -50,3 +51,24 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
   ]
 }
 ```
+
+The same process can be done for the other blocks, with their according tags and functions.
+
+## API Utils
+```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance system.
+
+* ```boolean hasNoFrequency()``` returns true if the provided frequency is not set. Can accept a Block Entity, an ItemStack or an Int.
+* ```boolean hasNoClearance()``` returns true if the provided clearance is not set. Can accept a Block Entity, an ItemStack or an Int.
+* ```boolean hasNoData()``` returns true if both provided clearance and frequency are not set. Can accept a Block Entity, an ItemStack or two Ints.
+* ```boolean matchFrequency()``` returns true if both provided frequencies matches. Can accept Block Entities, ItemStacks or Ints.
+* ```boolean hasRequiredClearance()``` returns true if the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
+* ```boolean canInteract()``` returns true if both provided frequencies matches and that the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
+* ```int getFrequency()``` returns the provided holder's frequency. Can accept Block Entities or ItemStacks.
+* ```ItemStack setFrequency()``` returns the provided holder with it's new frequency applied. Can accept ItemStacks only (for now).
+* ```int getClearance()``` returns the provided holder's clearance. Can accept Block Entities or ItemStacks.
+* ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (for now).
+* ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
+
+## Tags
+This is the list of SecureLib's tags:
+* 
