@@ -2,6 +2,8 @@
 
 # Welcome to the home page of the SecureLib Wiki for Devs!
 
+### If you have any special needs about the API/Utils, make an issue to suggest it, I'll be as quick as possible.
+
 **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
 * [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
