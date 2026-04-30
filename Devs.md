@@ -30,7 +30,7 @@ dependencies {
 ```
 You can then reload your gradle project to download the dependencies.
 
-# Block Registry
+### Block Registry
 To register you own custom SecureLib blocks (like a keypad in this example), you can call the ```registerKeypad()``` method in your mod's main class, passing the custom block as the argument.
 ```
 import net.rubii.securelib.api.SecureLibBlocksRegistry;
