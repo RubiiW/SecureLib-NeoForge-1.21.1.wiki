@@ -3,7 +3,7 @@
 # Welcome to the home page of the SecureLib Wiki for Devs!
 
 Content:
-* Installation
+* [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
 * Block Registering
 * API Utils
 
