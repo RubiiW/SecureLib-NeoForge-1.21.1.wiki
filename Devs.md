@@ -11,7 +11,7 @@ Make an issue to suggest it, I'll be as quick as possible.
 * [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
 
-# Installation
+### Installation
 Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```. It should look like this:
 
 ```
@@ -57,7 +57,7 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 
 The same process can be done for the other blocks, with their according tags and functions.
 
-# API Utils
+### API Utils
 ```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance system.
 
 * ```boolean hasNoFrequency()``` returns true if the provided frequency is not set. Can accept a Block Entity, an ItemStack or an Int.
@@ -72,7 +72,7 @@ The same process can be done for the other blocks, with their according tags and
 * ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (for now).
 * ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
 
-# Tags
+### Tags
 This is the list of SecureLib's block tags:
 * ```securelib:card_readers```
 * ```securelib:keypad_readers```
