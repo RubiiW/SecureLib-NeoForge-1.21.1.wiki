@@ -67,9 +67,9 @@ The same process can be done for the other blocks, with their according tags and
 * ```boolean hasRequiredClearance()``` returns true if the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
 * ```boolean canInteract()``` returns true if both provided frequencies matches and that the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
 * ```int getFrequency()``` returns the provided holder's frequency. Can accept Block Entities or ItemStacks.
-* ```ItemStack setFrequency()``` returns the provided holder with it's new frequency applied. Can accept ItemStacks only (for now).
+* ```ItemStack setFrequency()``` returns the provided holder with it's new frequency applied. Can accept ItemStacks only (Block Entities Compat Untested).
 * ```int getClearance()``` returns the provided holder's clearance. Can accept Block Entities or ItemStacks.
-* ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (for now).
+* ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (Block Entities Compat Untested).
 * ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
 
 ### Tags
