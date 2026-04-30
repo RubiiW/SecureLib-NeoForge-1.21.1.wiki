@@ -70,5 +70,13 @@ The same process can be done for the other blocks, with their according tags and
 * ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
 
 ## Tags
-This is the list of SecureLib's tags:
-* 
+This is the list of SecureLib's block tags:
+* ```securelib:card_readers```
+* ```securelib:keypad_readers```
+* ```securelib:keypads```
+
+This is the list of SecureLib's item tags:
+* ```securelib:skeleton_keycards```
+* ```securelib:keycards```
+* ```securelib:data_recievers``` (used for writing frequencies and clearances on items)
+* ```securelib:keypad_bypass``` (used to detect items that should not open the keypad menu)
