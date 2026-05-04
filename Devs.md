@@ -70,6 +70,7 @@ The same process can be done for the other blocks, with their according tags and
 * ```ItemStack setFrequency()``` returns the provided holder with it's new frequency applied. Can accept ItemStacks only (Block Entities Compat Untested).
 * ```int getClearance()``` returns the provided holder's clearance. Can accept Block Entities or ItemStacks.
 * ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (Block Entities Compat Untested).
+* ```ItemStack withColor()``` returns the input keycard with the input color, with option for tooltip visualisation. Can accept ItemStacks, RGB values (String/Int.s) and Booleans.
 * ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
 
 ### Tags
