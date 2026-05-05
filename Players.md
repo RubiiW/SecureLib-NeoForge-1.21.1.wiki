@@ -30,7 +30,7 @@ You can use this mod in your modpack if you give proper credit.
 #### ITEMS:
 **Keycard**
 
-![Keycard Recipe](https://cdn.modrinth.com/data/cached_images/b4a4318949b9e1cda3df748eb0aa873e6d1c49b1.png)
+![Keycard Recipe](https://cdn.modrinth.com/data/cached_images/411582e4b356ef1f4ef88d8bdc1dab01a06ed4ce.png)
 
 **Reader Editor**
 
