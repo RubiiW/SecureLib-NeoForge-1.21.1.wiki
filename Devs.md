@@ -65,13 +65,22 @@ The same process can be done for the other blocks, with their according tags and
 * ```boolean hasNoData()``` returns true if both provided clearance and frequency are not set. Can accept a Block Entity, an ItemStack or two Ints.
 * ```boolean matchFrequency()``` returns true if both provided frequencies matches. Can accept Block Entities, ItemStacks or Ints.
 * ```boolean hasRequiredClearance()``` returns true if the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
-* ```boolean canInteract()``` returns true if both provided frequencies matches and that the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
+* ```CardInteractionResult canInteract()``` returns a CardInteractionResult based on the provided frequencies and clearances. Can accept Block Entities, ItemStacks or Ints.
 * ```int getFrequency()``` returns the provided holder's frequency. Can accept Block Entities or ItemStacks.
 * ```ItemStack setFrequency()``` returns the provided holder with it's new frequency applied. Can accept ItemStacks only (Block Entities Compat Untested).
 * ```int getClearance()``` returns the provided holder's clearance. Can accept Block Entities or ItemStacks.
 * ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (Block Entities Compat Untested).
-* ```ItemStack withColor()``` returns the input keycard with the input color, with option for tooltip visualisation. Can accept ItemStacks, RGB values (String/Int.s) and Booleans.
+* ```ItemStack keycard()``` returns the (optional) input keycard with the input name, color abd with an option for tooltip visualisation. Can accept ItemStacks (optional), Components, RGB values (String/Int.s) and Booleans.
 * ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
+
+The CardInteractionResult enum has the following values:
+* ```SUCCESS``` -> Returned when the frequencies match and the item clearance is superior or equal to the block one.
+* ```FREQUENCY_FAIL``` -> Returned when the frequencies doesn't match but the item clearance is superior or equal to the block one.
+* ```CLEARANCE_FAIL``` -> Returned when the fequencies match but the item clearance is inferior to the block one.
+* ```COMPLETE_FAIL``` -> Returned when the frequencies doesn't match and the item clearance is inferior to the block one.
+* ```BLOCK_NO_DATA``` -> Returned when the block has no data but the item has.
+* ```ITEM_NO_DATA``` -> Returned when the block has data but the item doesn't.
+* ```BOTH_NO_DATA``` -> Returned when neither the block or item has data.
 
 ### Tags
 This is the list of SecureLib's block tags:
