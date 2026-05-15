@@ -22,7 +22,7 @@ repositories {
 
 Then, still in your ```build.gradle```, edit the ```dependencies``` category to include ```implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'```.
 
-It should look like this. Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the currently latest ```1.6.5```).
+It should look like this. Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the currently latest ```1.6.6```).
 ```
 dependencies {
     implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'
