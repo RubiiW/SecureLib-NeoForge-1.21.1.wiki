@@ -56,6 +56,11 @@ You can use this mod in your modpack if you give proper credit.
 - The Frequency is a text that defines which elements can interact in your infrastructure, for instance, a Keycard with a Frequency of "TestFreq1" won't be able to interact with a Card Reader of Frequency "TestFreq2".
 - ⚠️Frequencies are **hashed**, that means that anyone can see them, but no one can reproduce them easily. For instance, "TestFreq1" will output "800698151" and "TestFreq2" will output "800698152", which means that you can decrypt your way to a frequency, hardly.⚠️
 
+### The New Tri-Data System
+- The Tri-Data System uses 3 different clearances, a left one (L), middle one (M), and right one (R). All of them are numbers between 0 to 3 (inclusive)
+- In order to interact with objects using a Tri-Data System, the 3 clearances must be equal or higher than the block's one.
+- It's like having 3 keycards with 3 readers that would need to be active at the same time. Except it's combined in 1 item and 1 block.
+
 ### Tags
 This is the list of SecureLib's block tags:
 * ```securelib:card_readers```
@@ -64,6 +69,9 @@ This is the list of SecureLib's block tags:
 
 This is the list of SecureLib's item tags:
 * ```securelib:skeleton_keycards```
+* ```securelib:cards``` (used for all types of cards)
 * ```securelib:keycards```
 * ```securelib:data_recievers``` (used for writing frequencies and clearances on items)
 * ```securelib:keypad_bypass``` (used to detect items that should not open the keypad menu)
+* ```securelib:tricards```
+* ```securelib:tridata_receivers``` (used for writing frequencies and 3 clearances on items)
