@@ -97,6 +97,9 @@ This is the list of SecureLib's block tags:
 
 This is the list of SecureLib's item tags:
 * ```securelib:skeleton_keycards```
+* ```securelib:cards``` (used for all types of cards)
 * ```securelib:keycards```
 * ```securelib:data_recievers``` (used for writing frequencies and clearances on items)
 * ```securelib:keypad_bypass``` (used to detect items that should not open the keypad menu)
+* ```securelib:tricards```
+* ```securelib:tridata_receivers``` (used for writing frequencies and 3 clearances on items)
