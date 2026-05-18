@@ -33,14 +33,26 @@ You can use this mod in your modpack if you give proper credit.
 
 ![Keycard Recipe](https://cdn.modrinth.com/data/cached_images/411582e4b356ef1f4ef88d8bdc1dab01a06ed4ce.png)
 
+**Tricard**
+
+![Tricard Recipe](https://cdn.modrinth.com/data/cached_images/490ea6571a68a2460fada34c322e58ce52a916ea.png)
+
 **Reader Editor**
 
 ![Reader Editor Recipe](https://cdn.modrinth.com/data/cached_images/71d526165d280479b5310ce0675a97f0a2f0e8c7.png)
+
+**Tri-Reader Editor**
+
+![Tri-Reader Editor Recipe](https://cdn.modrinth.com/data/cached_images/e69c3b4f70ab497ab3d1b4c9aadc231cd6f919df.png)
 
 #### BLOCKS:
 **Card Writer**
 
 ![Card Writer Recipe](https://cdn.modrinth.com/data/cached_images/90d66e5d4610e88ca7309e1a3c6e07b5876f8176.png)
+
+**Tricard Writer**
+
+![Tricard Writer Recipe](https://cdn.modrinth.com/data/cached_images/cd2502f4186784563645f39117e7fe0f08774979.png)
 
 **Card Printer**
 
