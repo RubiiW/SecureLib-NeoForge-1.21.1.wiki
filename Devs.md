@@ -22,7 +22,7 @@ repositories {
 
 Then, still in your ```build.gradle```, edit the ```dependencies``` category to include ```implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'```.
 
-It should look like this. Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the currently latest ```1.6.6```).
+It should look like this. Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the currently latest ```1.7.0```).
 ```
 dependencies {
     implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'
@@ -61,17 +61,24 @@ The same process can be done for the other blocks, with their according tags and
 ```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance system.
 
 * ```boolean hasNoFrequency()``` returns true if the provided frequency is not set. Can accept a Block Entity, an ItemStack or an Int.
-* ```boolean hasNoClearance()``` returns true if the provided clearance is not set. Can accept a Block Entity, an ItemStack or an Int.
-* ```boolean hasNoData()``` returns true if both provided clearance and frequency are not set. Can accept a Block Entity, an ItemStack or two Ints.
+* ```boolean hasNoClearance()``` returns true if the provided clearance(s) is/are not set. Can accept a Block Entity, an ItemStack or Int(s).
+* ```boolean hasNoData()``` returns true if both provided clearance(s) and frequency are not set. Can accept a Block Entity, an ItemStack or Ints.
 * ```boolean matchFrequency()``` returns true if both provided frequencies matches. Can accept Block Entities, ItemStacks or Ints.
 * ```boolean hasRequiredClearance()``` returns true if the item clearance is superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
+* ```boolean hasRequiredClearances()``` returns true if the item clearances are superior or equal to the block one. Can accept Block Entities, ItemStacks or Ints.
 * ```CardInteractionResult canInteract()``` returns a CardInteractionResult based on the provided frequencies and clearances. Can accept Block Entities, ItemStacks or Ints.
+* ```CardInteractionResult canTriInteract()``` returns a CardInteractionResult based on the provided frequencies and tri-clearances. Can accept Block Entities, ItemStacks or Ints.
 * ```int getFrequency()``` returns the provided holder's frequency. Can accept Block Entities or ItemStacks.
 * ```ItemStack setFrequency()``` returns the provided holder with it's new frequency applied. Can accept ItemStacks only (Block Entities Compat Untested).
 * ```int getClearance()``` returns the provided holder's clearance. Can accept Block Entities or ItemStacks.
-* ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks only (Block Entities Compat Untested).
+* ```ItemStack setClearance()``` returns the provided holder with it's new clearance applied. Can accept ItemStacks, BlockEntities and Ints.
+* ```int getLClearance()``` returns the provided holder's left (L) clearance. Can accept Block Entities or ItemStacks.
+* ```int getMClearance()``` returns the provided holder's middle (M) clearance. Can accept Block Entities or ItemStacks.
+* ```int getRClearance()``` returns the provided holder's right (R) clearance. Can accept Block Entities or ItemStacks.
+* ```ItemStack setClearances()``` returns the provided holder with it's new clearances applied.Can accept ItemStacks, BlockEntities and Ints.
 * ```ItemStack keycard()``` returns the (optional) input keycard with the input name, color abd with an option for tooltip visualisation. Can accept ItemStacks (optional), Components, RGB values (String/Int.s) and Booleans.
 * ```boolean isSkeleton()``` returns true if the item can interact with any frequency/clearance (part of the Skeleton Keycards tag). Can accept ItemStacks only.
+* ```boolean isTriData()``` returns true if the block uses the tri-data system, if no data is set in the block, it will be considered false. Can accept BlockEntities only.
 
 The CardInteractionResult enum has the following values:
 * ```SUCCESS``` -> Returned when the frequencies match and the item clearance is superior or equal to the block one.
