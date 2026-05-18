@@ -11,6 +11,7 @@ You can use this mod in your modpack if you give proper credit.
 ## **Content:**
 * [Recipes](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Recipes)
 * [Clearance & Frequency System](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Clearance--Frequency-System)
+* [Tri-Data System](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Clearance--Frequency-System)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Players#Tags)
 
 ### Recipes:
