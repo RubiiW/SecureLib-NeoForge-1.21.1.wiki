@@ -119,11 +119,12 @@ This is the list of SecureLib's item tags:
 <img width="780" height="320" alt="SecureLib Players Banner x10" src="https://github.com/user-attachments/assets/96f1aa5d-f5a1-4eeb-a2d8-6954e58c6c08" />
 
 * Requires SecureLib Button
-<img width="780" height="320" alt="Requires SecureLib Widget x10" src="https://github.com/user-attachments/assets/88700d91-ba41-4c7d-a5c4-2e312c176bb7" />
+<img width="780" height="320" alt="Requires SecureLib Widget x10" src="https://github.com/user-attachments/assets/32cdea4d-2065-43a7-be24-dfadfc564e38" />
+
 
 ```
 <a href="https://modrinth.com/mod/securelib/">
-  <img src="https://cdn.modrinth.com/data/cached_images/95d76185583ca8fec9e16671e2ef105d6e539e36.png" alt="Requires SecureLib" width="156" height="64">
+  <img src="https://github.com/user-attachments/assets/32cdea4d-2065-43a7-be24-dfadfc564e38" alt="Requires SecureLib" width="156" height="64">
 </a>
 
 ```
