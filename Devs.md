@@ -123,7 +123,7 @@ This is the list of SecureLib's item tags:
 
 ```
 <a href="https://modrinth.com/mod/securelib/">
-  <img src="https://cdn.modrinth.com/data/cached_images/95d76185583ca8fec9e16671e2ef105d6e539e36.png" alt="Requires SecureLib" width="117" height="48">
+  <img src="https://cdn.modrinth.com/data/cached_images/95d76185583ca8fec9e16671e2ef105d6e539e36.png" alt="Requires SecureLib" width="156" height="64">
 </a>
 
 ```
