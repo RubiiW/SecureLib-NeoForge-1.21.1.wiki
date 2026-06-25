@@ -10,6 +10,7 @@ Make an issue to suggest it, I'll be as quick as possible.
 * [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
 * [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
+* [Resources](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Resources)
 
 ### Installation
 Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```. It should look like this:
@@ -103,3 +104,26 @@ This is the list of SecureLib's item tags:
 * ```securelib:keypad_bypass``` (used to detect items that should not open the keypad menu)
 * ```securelib:tricards```
 * ```securelib:tridata_receivers``` (used for writing frequencies and 3 clearances on items)
+
+### Resources
+* Icon 
+<img width="240" height="240" alt="SecureLib Icon x10" src="https://github.com/user-attachments/assets/6724fc2a-d274-46fd-9474-436c60a4ee48" />
+
+* Banner
+<img width="780" height="240" alt="SecureLib Banner x10" src="https://github.com/user-attachments/assets/cb48e57f-c63f-4fb0-846e-43200ce2770a" />
+
+* Devs Banner
+<img width="780" height="320" alt="SecureLib Devs Banner x10" src="https://github.com/user-attachments/assets/8c767152-0e0a-49c3-b347-09f7b54dc569" />
+
+* Players Banner
+<img width="780" height="320" alt="SecureLib Players Banner x10" src="https://github.com/user-attachments/assets/96f1aa5d-f5a1-4eeb-a2d8-6954e58c6c08" />
+
+* Requires SecureLib Button
+<img width="780" height="320" alt="Requires SecureLib Widget x10" src="https://github.com/user-attachments/assets/88700d91-ba41-4c7d-a5c4-2e312c176bb7" />
+
+```
+<a href="https://modrinth.com/mod/securelib/">
+  <img src="https://cdn.modrinth.com/data/cached_images/95d76185583ca8fec9e16671e2ef105d6e539e36.png" alt="Requires SecureLib" width="117" height="48">
+</a>
+
+```
