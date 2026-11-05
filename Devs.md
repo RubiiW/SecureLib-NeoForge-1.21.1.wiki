@@ -6,7 +6,7 @@
 
 # **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
-* [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
+* [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Adding-Blocks)
 * [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
 * [Resources](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Resources)
@@ -36,7 +36,8 @@ Make sure to replace ```VERSION``` with the version of the mod you want to use (
 
 You can then reload your gradle project to download the dependency.
 
-## Adding Blocks: Registry
+## Adding Blocks
+### Registry
 To register you own custom SecureLib blocks (like a keypad in this example), you can call the ```registerKeypad()``` method in your mod's main class, passing the custom block as the argument.
 ```
 import net.rubii.securelib.api.SecureLibBlocksRegistry;
@@ -63,12 +64,12 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 
 The same process can be done for the other blocks, with their according tags and functions.
 
-## Adding Blocks: Abstract Classes
+### Abstract Classes
 **IN WRITING PROGRESS**
 There are multiple abstract classes in ```net.rubii.securelib.api.block```.
 The first three are ```AbstractCardReaderBlock```, ```AbstractKeypadBlock``` and ```AbstractKeypadReaderBlock```
 
-## Adding Blocks: Events
+### Events
 **IN WRITING PROGRESS**
 
 ## API Utils
