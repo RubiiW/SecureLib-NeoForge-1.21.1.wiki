@@ -2,8 +2,8 @@
 
 # Welcome to the home page of the SecureLib Wiki for Devs!
 
-### Any special needs about the API/Utils?
-Make an issue to suggest it, I'll be as quick as possible.
+### Any bug, missing feature or feedback about the API/Utils?
+Make an issue to about it, I'll be as quick as possible.
 
 ## **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
@@ -60,7 +60,6 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 The same process can be done for the other blocks, with their according tags and functions.
 
 ### Abstract Classes
-
 **IN WRITING PROGRESS**
 
 ### API Utils
