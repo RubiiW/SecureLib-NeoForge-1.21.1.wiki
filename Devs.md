@@ -2,18 +2,16 @@
 
 # Welcome to the home page of the SecureLib Wiki for Devs!
 
-### Any bug, missing feature or feedback about the API/Utils?
-Make an issue to about it, I'll be as quick as possible.
+**Any bug, missing feature or feedback about the API/Utils? Make an issue to about it, I'll be as quick as possible.**
 
-## **Content:**
+# **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
 * [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
-* [Abstract Classes](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Abstract-Classes)
 * [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
 * [Resources](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Resources)
 
-### Installation
+## Installation
 Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```.
 
 It should look like this:
@@ -38,7 +36,7 @@ Make sure to replace ```VERSION``` with the version of the mod you want to use (
 
 You can then reload your gradle project to download the dependency.
 
-### Adding Blocks: Registry
+## Adding Blocks: Registry
 To register you own custom SecureLib blocks (like a keypad in this example), you can call the ```registerKeypad()``` method in your mod's main class, passing the custom block as the argument.
 ```
 import net.rubii.securelib.api.SecureLibBlocksRegistry;
@@ -65,15 +63,15 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 
 The same process can be done for the other blocks, with their according tags and functions.
 
-### Adding Blocks: Abstract Classes
+## Adding Blocks: Abstract Classes
 **IN WRITING PROGRESS**
 There are multiple abstract classes in ```net.rubii.securelib.api.block```.
 The first three are ```AbstractCardReaderBlock```, ```AbstractKeypadBlock``` and ```AbstractKeypadReaderBlock```
 
-### Adding Blocks: Events
+## Adding Blocks: Events
 **IN WRITING PROGRESS**
 
-### API Utils
+## API Utils
 ```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance(s) system.
 
 * ```boolean hasNoFrequency()``` returns true if the provided frequency is not set. Can accept a Block Entity, an ItemStack or an Int.
@@ -105,7 +103,7 @@ The CardInteractionResult enum has the following values:
 * ```ITEM_NO_DATA``` -> Returned when the block has data but the item doesn't.
 * ```BOTH_NO_DATA``` -> Returned when neither the block or item has data.
 
-### Tags
+## Tags
 This is the list of SecureLib's block tags:
 * ```securelib:card_readers```
 * ```securelib:keypad_readers```
@@ -120,7 +118,7 @@ This is the list of SecureLib's item tags:
 * ```securelib:tricards```
 * ```securelib:tridata_receivers``` (used for writing frequencies and 3 clearances on items)
 
-### Resources
+## Resources
 * Icon 
 <img width="240" height="240" alt="SecureLib Icon x10" src="https://github.com/user-attachments/assets/6724fc2a-d274-46fd-9474-436c60a4ee48" />
 
@@ -141,5 +139,4 @@ This is the list of SecureLib's item tags:
 <a href="https://modrinth.com/mod/securelib/">
   <img src="https://github.com/user-attachments/assets/32cdea4d-2065-43a7-be24-dfadfc564e38" alt="Requires SecureLib" width="156" height="64">
 </a>
-
 ```
