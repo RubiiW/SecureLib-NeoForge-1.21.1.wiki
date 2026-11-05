@@ -6,7 +6,7 @@
 
 # **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
-* [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Adding-Blocks)
+* [Adding Blocks](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Adding-Blocks)
 * [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
 * [Resources](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Resources)
