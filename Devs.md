@@ -65,19 +65,12 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 The same process can be done for the other blocks, with their according tags and functions.
 
 ### Abstract Classes
-**IN WRITING PROGRESS**
-
-There are multiple abstract classes in ```net.rubii.securelib.api.block```.
+There are multiple abstract classes in ```net.rubii.securelib.api.block``` and ```net.rubii.securelib.api.block.entity```.
 
 The first three are ```AbstractCardReaderBlock```, ```AbstractKeypadBlock``` and ```AbstractKeypadReaderBlock```.
-
-
 And the last three are ```AbstractCardReaderBlockEntity```, ```AbstractKeypadBlockEntity``` and ```AbstractKeypadReaderBlockEntity```. 
 
-Found in ```net.rubii.securelib.api.block.entity```.
-
 Their objective is to provide a template to use for blocks using the default Card reading and/or Keypad systems.
-
 You can't use them as-is though, as you will need to override at least two method: 
 
 Note that ```YourCustomBlockEntityClass``` should be extending ```Abstract[CardReader/Keypad/KeypadReader]BlockEntity```
