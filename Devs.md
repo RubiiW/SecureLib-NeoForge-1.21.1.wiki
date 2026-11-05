@@ -8,6 +8,7 @@ Make an issue to suggest it, I'll be as quick as possible.
 ## **Content:**
 * [Installation](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Installation)
 * [Block Registry](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Block-Registry)
+* [Abstract Classes](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Abstract-Classes)
 * [API Utils](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#API-Utils)
 * [Tags](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Tags)
 * [Resources](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Resources)
@@ -57,6 +58,10 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 ```
 
 The same process can be done for the other blocks, with their according tags and functions.
+
+### Abstract Classes
+
+**IN WRITING PROGRESS**
 
 ### API Utils
 ```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance system.
