@@ -14,27 +14,31 @@ Make an issue to about it, I'll be as quick as possible.
 * [Resources](https://github.com/RubiiW/SecureLib-NeoForge-1.21.1/wiki/Devs#Resources)
 
 ### Installation
-Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```. It should look like this:
+Inside your ```build.gradle```, edit the ```repositories``` category to include ```maven { url 'https://jitpack.io' }```.
 
+It should look like this:
 ```
 repositories {
     maven { url 'https://jitpack.io' }
+    //Your other repositories
 }
 ```
 
 Then, still in your ```build.gradle```, edit the ```dependencies``` category to include ```implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'```.
 
+It should look like this:
 ```
 dependencies {
     implementation 'com.github.RubiiW:SecureLib-NeoForge-1.21.1:VERSION'
+    //Your other dependencies
 }
 ```
 
-It should look like this. Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the currently latest ```2.0.0```).
+Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the current latest version is ```2.0.0```).
 
-You can then reload your gradle project to download the dependencies.
+You can then reload your gradle project to download the dependency.
 
-### Block Registry
+### Adding Blocks: Registry
 To register you own custom SecureLib blocks (like a keypad in this example), you can call the ```registerKeypad()``` method in your mod's main class, passing the custom block as the argument.
 ```
 import net.rubii.securelib.api.SecureLibBlocksRegistry;
@@ -43,12 +47,12 @@ import net.rubii.securelib.api.SecureLibBlocksRegistry;
 public class YourModClass {
   public YourModClass(IEventBus modEventBus, ModContainer modContainer) {
         SecureLibBlocksRegistry.registerKeypad(YourModBlocksClass.CUSTOM_KEYPAD);
-        //Add your remaining code below
+        //Your other Main Class registrations
   }
 }
 ```
 
-Although it's not mendatory, it is recommanded to add your custom block to the according tag.
+Although it's not mandatory, it is recommended to add your custom block to the according tag.
 In this example ```data/securelib/tags/block/keypads.json``` should look like this: 
 ```
 {
@@ -61,11 +65,16 @@ In this example ```data/securelib/tags/block/keypads.json``` should look like th
 
 The same process can be done for the other blocks, with their according tags and functions.
 
-### Abstract Classes
+### Adding Blocks: Abstract Classes
+**IN WRITING PROGRESS**
+There are multiple abstract classes in ```net.rubii.securelib.api.block```.
+The first three are ```AbstractCardReaderBlock```, ```AbstractKeypadBlock``` and ```AbstractKeypadReaderBlock```
+
+### Adding Blocks: Events
 **IN WRITING PROGRESS**
 
 ### API Utils
-```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance system.
+```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance(s) system.
 
 * ```boolean hasNoFrequency()``` returns true if the provided frequency is not set. Can accept a Block Entity, an ItemStack or an Int.
 * ```boolean hasNoClearance()``` returns true if the provided clearance(s) is/are not set. Can accept a Block Entity, an ItemStack or Int(s).
