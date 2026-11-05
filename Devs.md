@@ -95,7 +95,39 @@ Now, if you run the project and try to use your block, you will observe that it 
 Which we will fix in the very next chapter.
 
 ### Events
-**IN WRITING PROGRESS**
+Events are used in the Abstract Blocks to let devs choose the result of player's actions.
+There are three types of events in SecureLib: ```SetupEvents```, ```InteractionEvents``` and ```RemovalEvents```.
+
+In this example we will only focus on the second one, ```InteractionEvents```, as it is the most important one.
+
+As we continue from the previous classes, to make your block do something, you can declare a new subclass extending from the ```Abstract[CardReader/Keypad/KeypadReader]Block.InteractionEvents``` subclass. From there, you can override whichever interaction event you want, such as, but not limited to, simply logging a message when activated.
+
+To do this, we will override the activate method in the subclass (for a card reader in this example):
+```
+public class InteractionEvents extends AbstractCardReaderBlock.InteractionEvents {
+    @Override
+    public ItemInteractionResult activate(Level level, Player player, AbstractCardReaderBlockEntity be, BlockPos pos) {
+        if (!level.isClientSide()) {
+            YourModClass.LOGGER.info("Activated!");
+        }
+
+        return ItemInteractionResult.SUCCESS;
+    }
+}
+```
+
+Note: you can also call the super() method should you want to hook into the event instead of replacing it.
+
+After adding your event, you will need to replace the superclass' ```interactionEvents``` variable.
+You can do this simply in your block's constructor:
+```
+public YourCustomBlockClass(Properties properties, SoundEvent enableSound, SoundEvent disableSound, SoundEvent failSound, boolean informative) {
+    super(properties, enableSound, disableSound, failSound, informative);
+    this.interactionEvents = new InteractionEvents(); //Make sure this InteractionEvents class is your block's subclass
+}
+```
+
+This can also be applied for the two other event classes and their respecting events.
 
 ## API Utils
 ```net.rubii.securelib.api.SecureLibUtils``` is a class that contains methods to ease the use of SecureLib's frequency and clearance(s) system.
