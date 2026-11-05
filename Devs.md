@@ -66,8 +66,40 @@ The same process can be done for the other blocks, with their according tags and
 
 ### Abstract Classes
 **IN WRITING PROGRESS**
+
 There are multiple abstract classes in ```net.rubii.securelib.api.block```.
-The first three are ```AbstractCardReaderBlock```, ```AbstractKeypadBlock``` and ```AbstractKeypadReaderBlock```
+
+The first three are ```AbstractCardReaderBlock```, ```AbstractKeypadBlock``` and ```AbstractKeypadReaderBlock```.
+
+
+And the last three are ```AbstractCardReaderBlockEntity```, ```AbstractKeypadBlockEntity``` and ```AbstractKeypadReaderBlockEntity```. 
+
+Found in ```net.rubii.securelib.api.block.entity```.
+
+Their objective is to provide a template to use for blocks using the default Card reading and/or Keypad systems.
+
+You can't use them as-is though, as you will need to override at least two method: 
+
+Note that ```YourCustomBlockEntityClass``` should be extending ```Abstract[CardReader/Keypad/KeypadReader]BlockEntity```
+
+In your custom block class, override this method
+```
+@Override
+@Nullable
+public BlockEntity newBlockEntity(@NotNull BlockPos blockPos, @NotNull BlockState blockState) {
+    return new YourCustomBlockEntityClass(blockPos, blockState);
+}
+```
+
+Then, in your custom block entity class, change the constructor to provide a type
+```
+public YourCustomBlockEntityClass(BlockPos pos, BlockState blockState) {
+    super(YourModBlockEntityTypes.CUSTOM_BLOCK_ENTITY_TYPE.get(), pos, blockState);
+}
+```
+
+Now, if you run the project and try to use your block, you will observe that it does nothing when activated.
+Which we will fix in the very next chapter.
 
 ### Events
 **IN WRITING PROGRESS**
