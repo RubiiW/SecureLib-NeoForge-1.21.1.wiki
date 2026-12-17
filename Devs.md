@@ -32,7 +32,7 @@ dependencies {
 }
 ```
 
-Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the current latest version is ```2.0.0```).
+Make sure to replace ```VERSION``` with the version of the mod you want to use (for instance, the current latest version is ```2.1.1```).
 
 You can then reload your gradle project to download the dependency.
 
